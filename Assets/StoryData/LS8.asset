@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ad068915a49811c9cdcc249c376585, type: 3}
+  m_Name: LS8
+  m_EditorClassIdentifier: 
+  levelIndex: 7
+  levelTitle: Level 8
+  ageLabel: "L\u1EF1a ch\u1ECDn tu\u1ED5i tr\u01B0\u1EDFng th\xE0nh"
+  scenarioName: "\u0110am m\xEA hay \u1ED5n \u0111\u1ECBnh"
+  introText: "Ng\xE3 t\u01B0 l\u1EDBn c\u1EE7a cu\u1ED9c \u0111\u1EDDi... B\u1EA1n
+    r\u1EBD h\u01B0\u1EDBng n\xE0o?\n"
+  choices:
+  - emoji: 
+    choiceName: "Theo \u0111am m\xEA"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n ch\u1ECDn ch\xE1y h\u1EBFt m\xECnh, d\xF9 con \u0111\u01B0\u1EDDng
+      \u0111\u1EA7y r\u1EE7i ro"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 0
+      creative: 20
+      social: 0
+      stress: 20
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "\u1ED4n \u0111\u1ECBnh"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n ch\u1ECDn s\u1EF1 an to\xE0n v\xE0 m\u1ED9t t\u01B0\u01A1ng
+      lai ch\u1EAFc ch\u1EAFn"
+    statDelta:
+      caring: 0
+      logic: 20
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "C\xE2n b\u1EB1ng"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n c\u1ED1 g\u1EAFng gi\u1EEF m\u1ECDi th\u1EE9 trong tr\u1EA1ng
+      th\xE1i h\xE0i h\xF2a"
+    statDelta:
+      caring: 0
+      logic: 10
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 10
+    goalPointRef: {fileID: 0}

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ad068915a49811c9cdcc249c376585, type: 3}
+  m_Name: LS7
+  m_EditorClassIdentifier: 
+  levelIndex: 6
+  levelTitle: Level 7
+  ageLabel: "\u0110\u1ECBnh h\u01B0\u1EDBng ngh\u1EC1"
+  scenarioName: "B\u1EA1n mu\u1ED1n tr\u1EDF th\xE0nh ai?"
+  introText: "B\u1EA1n \u0111ang ngh\u0129 \u0111\u1EBFn t\u01B0\u01A1ng lai... \u0110am
+    m\xEA c\u1EE7a b\u1EA1n l\xE0?"
+  choices:
+  - emoji: 
+    choiceName: "Ngh\u1EC7 thu\u1EADt"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n theo \u0111u\u1ED5i c\xE1i \u0111\u1EB9p v\xE0 c\u1EA3m
+      x\xFAc c\u1EE7a ri\xEAng m\xECnh"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 0
+      creative: 20
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "Khoa h\u1ECDc"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n t\xECm ki\u1EBFm c\xE2u tr\u1EA3 l\u1EDDi cho c\xE1ch th\u1EBF
+      gi\u1EDBi v\u1EADn h\xE0nh"
+    statDelta:
+      caring: 0
+      logic: 20
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "Kinh t\u1EBF"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n b\u01B0\u1EDBc v\xE0o con \u0111\u01B0\u1EDDng c\u1EE7a
+      c\u01A1 h\u1ED9i v\xE0 c\u1EA1nh tranh"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 0
+      creative: 0
+      social: 20
+      stress: 0
+    goalPointRef: {fileID: 0}

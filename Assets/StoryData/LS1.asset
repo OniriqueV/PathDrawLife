@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ad068915a49811c9cdcc249c376585, type: 3}
+  m_Name: LS1
+  m_EditorClassIdentifier: 
+  levelIndex: 0
+  levelTitle: Level 1
+  ageLabel: "1 tu\u1ED5i"
+  scenarioName: "M\xF3n \u0111\u1ED3 \u0111\u1EA7u ti\xEAn"
+  introText: "B\u1EA1n v\u1EEBa ch\xE0o \u0111\u1EDDi... Th\u1EBF gi\u1EDBi r\u1ED9ng
+    l\u1EDBn \u0111ang ch\u1EDD. M\xF3n \u0111\u1ED3 \u0111\u1EA7u ti\xEAn c\u1EE7a
+    b\u1EA1n l\xE0 g\xEC?"
+  choices:
+  - emoji: 
+    choiceName: "G\u1EA5u b\xF4ng"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n b\u1EAFt \u0111\u1EA7u nghi\xEAng v\u1EC1 s\u1EF1 \u1EA5m
+      \xE1p v\xE0 t\xECnh c\u1EA3m"
+    statDelta:
+      caring: 15
+      logic: 0
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "Qu\u1EA3 b\xF3ng"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "N\u0103ng l\u01B0\u1EE3ng v\xE0 s\u1EF1 d\u0169ng c\u1EA3m b\u1EAFt
+      \u0111\u1EA7u n\u1EA3y m\u1EA7m!"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 15
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "Quy\u1EC3n s\xE1ch"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n \u0111\xE3 y\xEAu th\xEDch tri th\u1EE9c t\u1EEB r\u1EA5t
+      s\u1EDBm..."
+    statDelta:
+      caring: 0
+      logic: 15
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}

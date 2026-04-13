@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ad068915a49811c9cdcc249c376585, type: 3}
+  m_Name: LS10
+  m_EditorClassIdentifier: 
+  levelIndex: 9
+  levelTitle: Level 10
+  ageLabel: "Tu\u1ED5i 18"
+  scenarioName: "M\xF3n qu\xE0 tr\u01B0\u1EDFng th\xE0nh"
+  introText: "M\u1ED9t c\u1ED9t m\u1ED1c \u0111\u1EB7c bi\u1EC7t. M\xF3n qu\xE0 b\u1EA1n
+    mu\u1ED1n l\xE0 g\xEC?\n"
+  choices:
+  - emoji: 
+    choiceName: "H\u1ECDc b\u1ED5ng"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n ch\u1ECDn tri th\u1EE9c l\xE0m h\xE0nh trang quan tr\u1ECDng
+      nh\u1EA5t"
+    statDelta:
+      caring: 0
+      logic: 15
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: 'Laptop '
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "M\u1ED9t c\xF4ng c\u1EE5 m\u1EDBi, m\u1EDF ra v\xF4 v\xE0n kh\u1EA3
+      n\u0103ng"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 0
+      creative: 15
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "Xe m\xE1y"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n khao kh\xE1t t\u1EF1 do v\xE0 nh\u1EEFng chuy\u1EBFn \u0111i
+      \u0111\u1EA7u ti\xEAn"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 0
+      creative: 0
+      social: 15
+      stress: 0
+    goalPointRef: {fileID: 0}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ad068915a49811c9cdcc249c376585, type: 3}
+  m_Name: LS2
+  m_EditorClassIdentifier: 
+  levelIndex: 1
+  levelTitle: Level 2
+  ageLabel: "5 tu\u1ED5i"
+  scenarioName: "G\xF3c vui ch\u01A1i m\u1EABu gi\xE1o"
+  introText: "L\u1EDBp h\u1ECDc nh\u1ECF, nhi\u1EC1u g\xF3c vui... B\u1EA1n th\xEDch
+    g\xF3c n\xE0o nh\u1EA5t?"
+  choices:
+  - emoji: 
+    choiceName: "G\xF3c v\u1EBD"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "Ngh\u1EC7 thu\u1EADt trong b\u1EA1n \u0111\xE3 \u01B0\u01A1m m\u1EA7m"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 0
+      creative: 15
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "X\u1EBFp h\xECnh"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "T\u01B0 duy c\u1EE7a b\u1EA1n \u0111\xE3 c\xF3 s\u1EF1 thay \u0111\u1ED5i"
+    statDelta:
+      caring: 0
+      logic: 15
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "K\u1EC3 chuy\u1EC7n"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n tr\u1EDF n\xEAn y\xEAu th\xEDch s\u1EF1 k\u1EBFt n\u1ED1i"
+    statDelta:
+      caring: 0
+      logic: 15
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}

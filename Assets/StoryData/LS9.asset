@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0ad068915a49811c9cdcc249c376585, type: 3}
+  m_Name: LS9
+  m_EditorClassIdentifier: 
+  levelIndex: 8
+  levelTitle: Level 9
+  ageLabel: "\u0110\u1EA1i h\u1ECDc"
+  scenarioName: "C\xE1nh c\u1EEDa t\u01B0\u01A1ng lai"
+  introText: "H\u1ED3 s\u01A1 x\xE9t tuy\u1EC3n... B\u1EA1n n\u1ED9p v\xE0o \u0111\xE2u?\n"
+  choices:
+  - emoji: 
+    choiceName: "\u0110H quen thu\u1ED9c"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n ch\u1ECDn m\xF4i tr\u01B0\u1EDDng quen thu\u1ED9c, d\u1EC5
+      th\xEDch nghi"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 0
+      creative: 0
+      social: 15
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "\u0110H h\u1ECDc thu\u1EADt"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n \u0111\u1EB7t m\u1EE5c ti\xEAu v\xE0o m\u1ED9t con \u0111\u01B0\u1EDDng
+      h\u1ECDc thu\u1EADt r\xF5 r\xE0ng"
+    statDelta:
+      caring: 0
+      logic: 15
+      brave: 0
+      creative: 0
+      social: 0
+      stress: 0
+    goalPointRef: {fileID: 0}
+  - emoji: 
+    choiceName: "Du h\u1ECDc"
+    goalColor: {r: 0, g: 0, b: 0, a: 0}
+    popupText: "B\u1EA1n b\u01B0\u1EDBc ra th\u1EBF gi\u1EDBi, mang theo c\u1EA3
+      \u01B0\u1EDBc m\u01A1 v\xE0 \xE1p l\u1EF1c"
+    statDelta:
+      caring: 0
+      logic: 0
+      brave: 20
+      creative: 0
+      social: 0
+      stress: 20
+    goalPointRef: {fileID: 0}
