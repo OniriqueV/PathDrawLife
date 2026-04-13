@@ -86,7 +86,9 @@ Assets/
  ├── UI/
  ├── ScriptableObjects/
  └── Art/
+ 
 📸 Screenshots and Video GamePlay
+
 https://drive.google.com/drive/folders/1FzqhLLr4tLNEAiWH-Ks_ndeh635iXB_5?hl=vi
 
 🔮 Roadmap (Future)
@@ -102,5 +104,7 @@ Unity Developer
 Kết hợp hyper-casual + narrative
 Gameplay đơn giản nhưng có chiều sâu
 Dễ mở rộng thêm chapter & story
+
 📥 Download (APK)
+
 https://drive.google.com/drive/folders/1FzqhLLr4tLNEAiWH-Ks_ndeh635iXB_5?hl=vi
